@@ -54,6 +54,20 @@ def language_of(text: str) -> str:
     if ROMAN_HI.search(text.lower()): return "hi-en"
     return "en"
 
+# Conservative compositional matching: evidence of repetition AND payment in the
+# same complaint. It does not infer refunds or change account scope, and is
+# deliberately not an unrestricted multilingual semantic model.
+REPEATED_PAYMENT = [
+ (r"\b(?:extra|additional|another|repeat(?:ed)?|again|second|identical)\b",r"\b(?:debit(?:ed)?|deduct(?:ed|ion)?|charg(?:e|ed)|payment|withdraw(?:al|n))\b",r"\b(?:same|identical|once|one|single)\b"),
+ (r"(?:फिर|दोबारा|दुबारा)",r"(?:रकम|पैसे|भुगतान|डेबिट|कटा)",r"(?:वही|एक ही|समान|एक बार)"),
+ (r"(?:మళ్లీ|మళ్ళీ|మరలా)",r"(?:మొత్తం|డబ్బు|చెల్లింపు|డెబిట్)",r"(?:అదే|ఒక్క|ఒకే)"),
+ (r"\b(?:malli|marala|phir|dobara)\b",r"\b(?:amount|debit|deduct|cut|payment|paisa|dabbu|charged)\w*\b",r"\b(?:same|wahi|oka|ek|okkate|okate)\b"),
+]
+COMPOSITION_NEGATION = re.compile(r"\b(?:not|never|no|didn't|did not|wasn't|without)\b|नहीं|मत|కాదు|లేదు|\b(?:kaadu|kaadhu|nahi|nहीं|nahin)\b")
+def compositional_duplicate(value: str) -> bool:
+    if COMPOSITION_NEGATION.search(value): return False
+    return any(all(re.search(part,value) for part in parts) for parts in REPEATED_PAYMENT)
+
 def parse(text: Any, supplied_ref: str | None = None) -> dict[str, Any]:
     if not isinstance(text,str) or not text.strip() or len(text)>2000:
         return {"language":"en","intent":"invalid_input","order_ids":[]}
@@ -67,7 +81,7 @@ def parse(text: Any, supplied_ref: str | None = None) -> dict[str, Any]:
         intent="unsafe_request"
     elif any(s in value for s in NEGATED):
         intent="unsupported_intent"
-    elif any(s in value for s in DUPLICATE):
+    elif any(s in value for s in DUPLICATE) or compositional_duplicate(value):
         intent="duplicate_payment"
     else: intent="unsupported_intent"
     return {"language":language_of(value),"intent":intent,"order_ids":ids}
