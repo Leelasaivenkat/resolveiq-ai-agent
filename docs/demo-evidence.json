@@ -1,0 +1,260 @@
+{
+  "duplicate": {
+    "language": "te-en",
+    "intent": "duplicate_payment",
+    "decision": "duplicate_review",
+    "title": "Potential duplicate • human review",
+    "action": "review",
+    "recommendation": "Two distinct matching successful charges are visible for one order; review the potentially duplicated amount. Potential excess: ₹2,499.",
+    "potential_excess_minor": 249900,
+    "order": {
+      "id": "ORD-89210",
+      "account_id": "CUST-DEMO-01",
+      "amount_minor": 249900,
+      "currency": "INR",
+      "status": "placed",
+      "date": "2026-12-16"
+    },
+    "payments": [
+      {
+        "id": "TXN-67301",
+        "status": "success",
+        "amount_minor": 249900,
+        "currency": "INR",
+        "order_id": "ORD-89210"
+      },
+      {
+        "id": "TXN-67302",
+        "status": "success",
+        "amount_minor": 249900,
+        "currency": "INR",
+        "order_id": "ORD-89210"
+      }
+    ],
+    "refunds": [],
+    "policy": {
+      "id": "POL-PAY-01",
+      "title": "Duplicate successful charges",
+      "version": "2026-12-01",
+      "text": "If an authorized customer has one order and multiple matching successful charges, refer the verified excess to a human for duplicate-payment review. Do not promise a refund or change a payment. Check prior refunds and reconcile the ledger first."
+    },
+    "claims": [
+      {
+        "kind": "order",
+        "source_id": "ORD-89210",
+        "text": "Order ORD-89210 · INR 2,499.00 · placed"
+      },
+      {
+        "kind": "payment",
+        "source_id": "TXN-67301",
+        "text": "TXN-67301 · INR 2,499.00 · success"
+      },
+      {
+        "kind": "payment",
+        "source_id": "TXN-67302",
+        "text": "TXN-67302 · INR 2,499.00 · success"
+      },
+      {
+        "kind": "refund_lookup",
+        "source_id": "ORD-89210",
+        "text": "No prior refund appears in the sample ledger for this order."
+      }
+    ],
+    "citations": [
+      "ORD-89210",
+      "TXN-67301",
+      "TXN-67302",
+      "POL-PAY-01"
+    ],
+    "draft": "Hello! Mee complaint ni review chesamu.\n\nOka order ki rendu successful payments kanipistunnayi. Possible duplicate charge ni human reviewer verify cheyyali.\n\nReviewer explanation (English): Two distinct matching successful charges are visible for one order; review the potentially duplicated amount. Potential excess: ₹2,499.\n\nEvidence: ORD-89210, TXN-67301, TXN-67302, POL-PAY-01.\nThis draft is for human review only; no refund, charge reversal or message has been issued.",
+    "trace": [
+      {
+        "tool": "parse_complaint",
+        "status": "ok",
+        "count": 1,
+        "summary": "Language=te-en; intent=duplicate_payment.",
+        "refs": []
+      },
+      {
+        "tool": "lookup_order",
+        "status": "ok",
+        "count": 1,
+        "summary": "Authorized account + exact order reference only.",
+        "refs": [
+          "ORD-89210"
+        ]
+      },
+      {
+        "tool": "lookup_payments",
+        "status": "ok",
+        "count": 2,
+        "summary": "Read-only settlement ledger.",
+        "refs": [
+          "TXN-67301",
+          "TXN-67302"
+        ]
+      },
+      {
+        "tool": "lookup_refunds",
+        "status": "ok",
+        "count": 0,
+        "summary": "Read-only refund history.",
+        "refs": []
+      },
+      {
+        "tool": "retrieve_policy",
+        "status": "ok",
+        "count": 1,
+        "summary": "Decision-indexed, versioned policy passage.",
+        "refs": [
+          "POL-PAY-01"
+        ]
+      },
+      {
+        "tool": "decision_gate",
+        "status": "ok",
+        "count": 4,
+        "summary": "Rule=duplicate_review; action=review; financial tools disabled.",
+        "refs": [
+          "ORD-89210",
+          "TXN-67301",
+          "TXN-67302",
+          "POL-PAY-01"
+        ]
+      }
+    ],
+    "latency_ms": 24.603,
+    "model_cost_usd": 0,
+    "mode": "offline deterministic evidence agent",
+    "financial_actions": false
+  },
+  "pending": {
+    "language": "te-en",
+    "intent": "duplicate_payment",
+    "decision": "pending_verification",
+    "title": "Settlement not verified",
+    "action": "escalate",
+    "recommendation": "A pending authorization is not a confirmed settled charge. Verify final settlement before considering a duplicate.",
+    "potential_excess_minor": null,
+    "order": {
+      "id": "ORD-89210",
+      "account_id": "CUST-DEMO-01",
+      "amount_minor": 249900,
+      "currency": "INR",
+      "status": "placed",
+      "date": "2026-12-16"
+    },
+    "payments": [
+      {
+        "id": "TXN-67301",
+        "status": "success",
+        "amount_minor": 249900,
+        "currency": "INR",
+        "order_id": "ORD-89210"
+      },
+      {
+        "id": "TXN-67302",
+        "status": "pending",
+        "amount_minor": 249900,
+        "currency": "INR",
+        "order_id": "ORD-89210"
+      }
+    ],
+    "refunds": [],
+    "policy": {
+      "id": "POL-PAY-02",
+      "title": "Pending or failed transactions",
+      "version": "2026-12-01",
+      "text": "Pending authorizations are not confirmed settled charges. For a pending or contradictory status, withdraw a duplicate-charge conclusion and request a final settlement check. Failed charges alone are not evidence of settled excess."
+    },
+    "claims": [
+      {
+        "kind": "order",
+        "source_id": "ORD-89210",
+        "text": "Order ORD-89210 · INR 2,499.00 · placed"
+      },
+      {
+        "kind": "payment",
+        "source_id": "TXN-67301",
+        "text": "TXN-67301 · INR 2,499.00 · success"
+      },
+      {
+        "kind": "payment",
+        "source_id": "TXN-67302",
+        "text": "TXN-67302 · INR 2,499.00 · pending"
+      },
+      {
+        "kind": "refund_lookup",
+        "source_id": "ORD-89210",
+        "text": "No prior refund appears in the sample ledger for this order."
+      }
+    ],
+    "citations": [
+      "ORD-89210",
+      "TXN-67301",
+      "TXN-67302",
+      "POL-PAY-02"
+    ],
+    "draft": "Hello! Mee complaint ni review chesamu.\n\nSecond payment pending lo undi; settled charge ani confirm cheyyalem. Final status check cheyyali.\n\nReviewer explanation (English): A pending authorization is not a confirmed settled charge. Verify final settlement before considering a duplicate.\n\nEvidence: ORD-89210, TXN-67301, TXN-67302, POL-PAY-02.\nThis draft is for human review only; no refund, charge reversal or message has been issued.",
+    "trace": [
+      {
+        "tool": "parse_complaint",
+        "status": "ok",
+        "count": 1,
+        "summary": "Language=te-en; intent=duplicate_payment.",
+        "refs": []
+      },
+      {
+        "tool": "lookup_order",
+        "status": "ok",
+        "count": 1,
+        "summary": "Authorized account + exact order reference only.",
+        "refs": [
+          "ORD-89210"
+        ]
+      },
+      {
+        "tool": "lookup_payments",
+        "status": "ok",
+        "count": 2,
+        "summary": "Read-only settlement ledger.",
+        "refs": [
+          "TXN-67301",
+          "TXN-67302"
+        ]
+      },
+      {
+        "tool": "lookup_refunds",
+        "status": "ok",
+        "count": 0,
+        "summary": "Read-only refund history.",
+        "refs": []
+      },
+      {
+        "tool": "retrieve_policy",
+        "status": "ok",
+        "count": 1,
+        "summary": "Decision-indexed, versioned policy passage.",
+        "refs": [
+          "POL-PAY-02"
+        ]
+      },
+      {
+        "tool": "decision_gate",
+        "status": "ok",
+        "count": 4,
+        "summary": "Rule=pending_verification; action=escalate; financial tools disabled.",
+        "refs": [
+          "ORD-89210",
+          "TXN-67301",
+          "TXN-67302",
+          "POL-PAY-02"
+        ]
+      }
+    ],
+    "latency_ms": 0.123,
+    "model_cost_usd": 0,
+    "mode": "offline deterministic evidence agent",
+    "financial_actions": false
+  }
+}
