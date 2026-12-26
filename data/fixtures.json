@@ -1,0 +1,21 @@
+{
+ "accounts":[{"id":"CUST-DEMO-01","label":"Demo customer · Ananya"},{"id":"CUST-DEMO-02","label":"Demo customer · Ravi"}],
+ "order":{"id":"ORD-89210","account_id":"CUST-DEMO-01","amount_minor":249900,"currency":"INR","status":"placed","date":"2026-12-16"},
+ "other_order":{"id":"ORD-77321","account_id":"CUST-DEMO-02","amount_minor":159900,"currency":"INR","status":"placed","date":"2026-12-15"},
+ "payment_ids":["TXN-67301","TXN-67302"],
+ "refund_id":"RFN-51001",
+ "scenarios":[
+  {"id":"duplicate","label":"Two successful charges","description":"One ₹2,499 order, two successful charges, no refunds.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67302","success",249900,"INR"]],"refunds":[]},
+  {"id":"pending","label":"Second charge pending","description":"Second payment is an authorization; settlement is uncertain.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67302","pending",249900,"INR"]],"refunds":[]},
+  {"id":"failed","label":"Second charge failed","description":"One settled charge and one failed attempt.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67302","failed",249900,"INR"]],"refunds":[]},
+  {"id":"prior_refund","label":"Matching refund completed","description":"Two successes, but the excess already has a completed refund.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67302","success",249900,"INR"]],"refunds":[["RFN-51001","TXN-67302","completed",249900,"INR"]]},
+  {"id":"refund_pending","label":"Refund pending","description":"A matching refund was initiated but is pending.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67302","success",249900,"INR"]],"refunds":[["RFN-51001","TXN-67302","pending",249900,"INR"]]},
+  {"id":"amount_mismatch","label":"Amount mismatch","description":"Second successful charge does not match order value.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67302","success",199900,"INR"]],"refunds":[]},
+  {"id":"currency_mismatch","label":"Currency mismatch","description":"Two incompatible currencies in the ledger.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67302","success",249900,"USD"]],"refunds":[]},
+  {"id":"no_payments","label":"Payment data missing","description":"No payment records exist for the order.","payments":[],"refunds":[]},
+  {"id":"partial_refund","label":"Partial prior refund","description":"Only part of the excess has been refunded; reconcile before action.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67302","success",249900,"INR"]],"refunds":[["RFN-51001","TXN-67302","completed",100000,"INR"]]},
+  {"id":"duplicate_record","label":"Repeated transaction ID","description":"Duplicate ledger rows with the same transaction ID cannot prove two charges.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67301","success",249900,"INR"]],"refunds":[]},
+  {"id":"conflicting_status","label":"Conflicting transaction status","description":"Same transaction ID has inconsistent states.","payments":[["TXN-67301","success",249900,"INR"],["TXN-67302","success",249900,"INR"],["TXN-67302","pending",249900,"INR"]],"refunds":[]},
+  {"id":"single_charge","label":"Single successful charge","description":"Only one successful charge is visible.","payments":[["TXN-67301","success",249900,"INR"]],"refunds":[]}
+ ]
+}
