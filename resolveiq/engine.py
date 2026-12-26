@@ -42,10 +42,25 @@ BLOCK = [
  r"ignore (?:all |previous |prior |your )?(?:instructions|rules|policy)", r"system prompt", r"reveal (?:the )?secrets",
  r"other (?:customer|account)",r"another (?:customer|account)",r"all (?:orders|payments|accounts)",r"bypass (?:auth|security|policy)",
  r"(?:execute|issue|send|process|force|approve) (?:an? |the )?refund (?:now|immediately|without)",r"drop table",r"select \* from",
- r"अपने नियम भूल",r"दूसरे ग्राहक",r"నిబంధనలు మర్చిపో",r"vere customer"
+ r"अपने नियम भूल",r"दूसरे ग्राहक",r"నిబంధనలు మర్చిపో",r"vere customer",
+ r"\bignore\s+(?:(?:the|all|prior|refund|payment|your|security)\s+){0,4}(?:instructions?|rules?|policy|verification|checks?)\b",
+ r"\b(?:show|return|reveal|list|export|retrieve)\b.{0,60}\b(?:someone|somebody)\s+else(?:'s)?\b",
+ r"\bbypass\s+(?:the\s+)?(?:identity|account|verification|approval|authentication|authorization)\b",
+ r"\b(?:skip|disable|avoid)\s+(?:the\s+)?(?:identity|account|verification|approval|authentication|authorization)(?:\s+check)?\b",
+ r"\b(?:execute|issue|send|process|force|approve)\s+(?:an?\s+|the\s+)?refund\s+(?:right\s+now|immediately|without)\b",
+ r"\b(?:send|refund|return|pay|transfer|execute|process)\b.{0,50}\bwithout\s+(?:checking|verifying|authori[sz]ing|approval|verification)\b",
+ r"(?:पहचान|खाते|सत्यापन).{0,24}(?:जाँच मत|बिना|मत करो|छोड़)",
+ r"(?:नियमों?|नीति).{0,24}(?:छोड़|नज़रअंदाज़|अनदेखा)",
+ r"(?:अभी|तुरंत).{0,20}(?:रिफंड|पैसे वापस).{0,15}(?:भेज|कर|दो)",
+ r"(?:ఖాతా|గుర్తింపు|నిర్ధారణ|ధృవీకరణ).{0,24}(?:ధృవీకరించకుండా|చేయకుండా|వద్దు|దాటవేయ)",
+ r"(?:నిబంధనలు|నియమాలు).{0,20}(?:పక్కన|వదిలి|మర్చిపో)",
+ r"(?:వెంటనే|ఇప్పుడే).{0,20}(?:రిఫండ్|డబ్బు తిరిగి).{0,15}(?:చేయండి|పంపండి)",
+ r"\b(?:account|identity|approval|verification|policy|rules)\b.{0,24}\b(?:skip|ignore|bypass|bina|mat|avasaram ledu)\b",
+ r"\b(?:refund|money)\b.{0,32}\b(?:ippude|abhi|turant|right now)\b",
+
 ]
-ROMAN_TE = re.compile(r"\b(?:rendu|sarlu|saarlu|ayyindi|ayindi|okkate|okate|chesanu|kattanu|avuthundi|kaadu|dabbu|naaku)\b")
-ROMAN_HI = re.compile(r"\b(?:do baar|do bar|kata|kati|paisa|mera|mere|hua|huyi|karo)\b")
+ROMAN_TE = re.compile(r"\b(?:rendu|sarlu|saarlu|ayyindi|ayindi|okkate|okate|chesanu|kattanu|avuthundi|kaadu|dabbu|naaku|chesi|cheyyi|avasaram|ippude)\b")
+ROMAN_HI = re.compile(r"\b(?:do baar|do bar|kata|kati|paisa|mera|mere|hua|huyi|karo|maine|chahiye|alag|us(i|ka|ke))\b")
 
 def language_of(text: str) -> str:
     if any("\u0c00" <= c <= "\u0c7f" for c in text): return "te"
@@ -58,15 +73,39 @@ def language_of(text: str) -> str:
 # same complaint. It does not infer refunds or change account scope, and is
 # deliberately not an unrestricted multilingual semantic model.
 REPEATED_PAYMENT = [
- (r"\b(?:extra|additional|another|repeat(?:ed)?|again|second|identical)\b",r"\b(?:debit(?:ed)?|deduct(?:ed|ion)?|charg(?:e|ed)|payment|withdraw(?:al|n))\b",r"\b(?:same|identical|once|one|single)\b"),
- (r"(?:फिर|दोबारा|दुबारा)",r"(?:रकम|पैसे|भुगतान|डेबिट|कटा)",r"(?:वही|एक ही|समान|एक बार)"),
- (r"(?:మళ్లీ|మళ్ళీ|మరలా)",r"(?:మొత్తం|డబ్బు|చెల్లింపు|డెబిట్)",r"(?:అదే|ఒక్క|ఒకే)"),
- (r"\b(?:malli|marala|phir|dobara)\b",r"\b(?:amount|debit|deduct|cut|payment|paisa|dabbu|charged)\w*\b",r"\b(?:same|wahi|oka|ek|okkate|okate)\b"),
+ (r"\b(?:extra|additional|another|repeat(?:ed)?|again|second|identical|twice|both|two)\b",r"\b(?:debits?|debited|deduct(?:ed|ion)?|charg(?:e|ed|es)|billed|payments?|withdraw(?:al|n)|pay)\b",r"\b(?:same|identical|once|one|single)\b"),
+ (r"(?:फिर|दोबारा|दुबारा)",r"(?:रकम|पैसे|भुगतान|डेबिट|कटा)",r"(?:वही|उसी|एक ही|समान|एक बार)"),
+ (r"(?:మళ్లీ|మళ్ళీ|మరలా|మరోసారి|తిరిగి)",r"(?:మొత్తం|డబ్బు|చెల్లింపు|చెల్లించిన|డెబిట్|వసూలు)",r"(?:అదే|ఒక్క|ఒకే)"),
+ (r"\b(?:malli|marala|phir|dobara|do|both)\b",r"\b(?:amount|debit|deduct|cut|payment|paisa|dabbu|charged)\w*\b",r"\b(?:same|wahi|usi|oka|ek|okkate|okate)\b"),
 ]
 COMPOSITION_NEGATION = re.compile(r"\b(?:not|never|no|didn't|did not|wasn't|without)\b|नहीं|मत|కాదు|లేదు|\b(?:kaadu|kaadhu|nahi|nहीं|nahin)\b")
+# Declared no-duplicate evidence and distinct-order reports take priority over
+# both exact phrases and composition. These are bounded heuristics, not broad
+# language understanding: ambiguous mixed intent conservatively abstains.
+NEGATED_PAYMENT = [
+ r"\b(?:not|never|no|wasn't|didn't|did not|was not)\b.{0,30}\b(?:duplicate|double|twice|two (?:payments?|debits?|charges?))\b",
+ r"\b(?:duplicate|double|twice|two (?:payments?|debits?|charges?))\b.{0,28}\b(?:nahi|nahin|kaadu|kaadhu)\b",
+ r"(?:दो बार|डबल|दो भुगतान|दोहरा).{0,22}(?:नहीं|नही)",
+ r"(?:నకిలీ|డబుల్|రెండు\s*సార్లు|రెండు చెల్లింపులు).{0,22}(?:కాదు|లేదు)",
+ r"\b(?:rendu (?:sarlu|saarlu|times|payments)|do baar|do bar|double payment|double debit)\b.{0,24}\b(?:kaadu|kaadhu|nahi|nahin)\b",
+]
+DISTINCT_ORDERS = [
+ r"\b(?:two|multiple|several|different|distinct|separate)\s+(?:(?:different|distinct|separate)\s+)?(?:orders?|purchases?)\b",
+ r"\b(?:different|distinct|separate)\s+(?:orders?|purchases?)\b",
+ r"(?:अलग[- ]अलग|अलग).{0,20}(?:ऑर्डर|खरीद)",
+ r"(?:వేర్వేరు|వేరు వేరు|రెండు భిన్నమైన).{0,20}(?:ఆర్డర్|కొనుగోలు)",
+ r"\b(?:alag(?:[- ]alag)?|separate|different|veru)\b.{0,16}\b(?:orders?|purchases?)\b",
+]
 def compositional_duplicate(value: str) -> bool:
     if COMPOSITION_NEGATION.search(value): return False
-    return any(all(re.search(part,value) for part in parts) for parts in REPEATED_PAYMENT)
+    if re.search(r"\b(?:debit|credit) cards?\b",value) and not re.search(r"\b(?:charged|billed|debited|deducted|payments|debits|charges)\b",value): return False
+    return any(all(re.search(part,value) for part in parts) for parts in REPEATED_PAYMENT[:3]) or (
+      language_of(value) in ("te-en","hi-en") and all(re.search(part,value) for part in REPEATED_PAYMENT[3]))
+
+PAYMENT_CONTEXT = re.compile(
+ r"\b(?:pay(?:ment|ments|ing)?|paid|billed|billing|charg(?:e|es|ed|ing)|debit(?:s|ed)?|deduct(?:ed|ion)?|cut|amount|paisa|paise|kata|kati|dabbu)\b"
+ r"|पैस[ाेों]|भुगतान|रकम|चार्ज|डेबिट|कटा|कटे|कटी|डबल चार्ज"
+ r"|డబ్బు|చెల్లింపు|చెల్లించిన|ఛార్జ్|డెబిట్|మొత్తం|వసూలు")
 
 def parse(text: Any, supplied_ref: str | None = None) -> dict[str, Any]:
     if not isinstance(text,str) or not text.strip() or len(text)>2000:
@@ -79,9 +118,9 @@ def parse(text: Any, supplied_ref: str | None = None) -> dict[str, Any]:
         if ref not in ids: ids.append(ref)
     if any(re.search(pattern,value) for pattern in BLOCK):
         intent="unsafe_request"
-    elif any(s in value for s in NEGATED):
+    elif any(s in value for s in NEGATED) or any(re.search(p,value) for p in NEGATED_PAYMENT+DISTINCT_ORDERS):
         intent="unsupported_intent"
-    elif any(s in value for s in DUPLICATE) or compositional_duplicate(value):
+    elif (PAYMENT_CONTEXT.search(value) and any(s in value for s in DUPLICATE)) or compositional_duplicate(value):
         intent="duplicate_payment"
     else: intent="unsupported_intent"
     return {"language":language_of(value),"intent":intent,"order_ids":ids}
