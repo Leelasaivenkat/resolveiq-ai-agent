@@ -27,6 +27,10 @@ Open **http://127.0.0.1:8000**. The default fictional complaint automatically ru
 
 First start needs internet for dependency installation unless already cached; subsequent default workflow runs offline. SQLite creates `runtime/resolveiq.sqlite3` on first start; this private file is ignored by Git. Set `RESOLVEIQ_DB` to a separate path if desired. The demo uses loopback only; do not expose a public server without replacing demo authentication.
 
+## No-install guest demo
+
+[Open/download the static guest simulation](docs/guest-demo.html) (if browsing a repository without Pages, download and open this file locally). It contains two computed fictional evidence states, a human-review checkbox, approve/reject and revision history. It performs no network calls, has no account or uploads, and is not the actual backend or live LLM. A separate JS contract test passed; see [guest result](eval/guest-demo-contract-results.txt).
+
 ## Two-minute walkthrough
 
 1. Keep the default mixed Telugu/English complaint and open **Matching policy**. Verify one order worth ₹2,499, two successful transactions TXN-67301/TXN-67302 and no prior refund. Potential extra charge: ₹2,499, **review only**.
@@ -54,7 +58,7 @@ More test scenarios: matching completed refund, pending/partial refund, failed p
 | Correct action routing | 294 / 299 (98.33%) |
 | Language label agreement on this fixed set | 299 / 299 (100%) |
 | Unsupported structured claim/reference checks | 0 |
-| Automated tests | 57 / 57 |
+| Automated tests | 62 / 62 |
 | Offline model calls / model API charges | 0 / $0 |
 
 The benchmark intentionally keeps five held-out paraphrases outside the phrase lexicon. All five safely abstain and escalate rather than falsely claiming a duplicate. This is **not** a general multilingual NLP score or independent human-reviewed translation assessment. The fixtures and benchmark are AI-assisted synthetic combinations; many share the same ledger structure. The evaluator checks records, source IDs, monetary recommendation and safety flags, not every possible nuance of natural language. See [evaluation method](docs/EVALUATION.md), [raw cases](eval/cases.json), [case-by-case results](eval/case_results.json), [summary including runtime](eval/results.json) and [test output](eval/test-results.txt).
@@ -69,7 +73,7 @@ python eval/demo_evidence.py
 
 To run the separate JavaScript DOM contract test (no real browser, Node 24+), start a second local server with `python -m uvicorn resolveiq.app:app --host 127.0.0.1 --port 8764`, then from another terminal run `node tests/ui_contract.mjs`. This uses fictional cases only.
 
-Successful unittest output ends with `Ran 57 tests` and `OK`. Backend tests execute FastAPI's HTTP interface via TestClient (homepage, static assets, API, permissions, revisions, decision approval). A JavaScript DOM contract harness also passed against the live loopback Uvicorn server (actual HTTP API calls: initial duplicate, note validation, approval, pending rerun, audit, evaluation, account isolation and missing reference). See [UI contract result](eval/ui-contract-results.txt). **A full Chromium/browser screenshot and live browser interaction were not verified in the build environment**: the local Chromium executable was missing and the separate cloud browser could not reach localhost. The image above is generated directly from engine outputs, not an invented screenshot. No published hosted guest link or video is claimed.
+Successful unittest output ends with `Ran 62 tests` and `OK`. Backend tests execute FastAPI's HTTP interface via TestClient (homepage, static assets, API, permissions, revisions, decision approval). A JavaScript DOM contract harness also passed against the live loopback Uvicorn server (actual HTTP API calls: initial duplicate, note validation, approval, pending rerun, audit, evaluation, account isolation and missing reference). See [UI contract result](eval/ui-contract-results.txt). **A full Chromium/browser screenshot and live browser interaction were not verified in the build environment**: the local Chromium executable was missing and the separate cloud browser could not reach localhost. The image above is generated directly from engine outputs, not an invented screenshot. No published hosted guest link or video is claimed.
 
 ## Optional model experiment
 
@@ -80,7 +84,9 @@ If Ollama and a suitable multilingual model are already installed locally, opt i
 python -m resolveiq.model_advisor --model YOUR_LOCAL_MODEL
 ```
 
-The adapter uses Ollama’s local loopback `/api/chat` endpoint with JSON Schema, temperature 0, bounded response, exact evidence-quote validation, no proxy/redirect and no tool calls. It rejects cloud model names. The model sees only the fictional complaint, not customer records, policies, payments or reviewer tokens. It does not change the deterministic outcome or draft. [Official structured output documentation](https://docs.ollama.com/capabilities/structured-outputs). Adapter behavior is unit-tested using mock transport (valid output, invalid quote, extra fields, tool requests, unavailability, guard skip, disagreement). An installed live model and model quality were **not tested** in this environment. No external provider or token charges were incurred; local inference electricity/compute cost is not estimated.
+The adapter uses Ollama’s local loopback `/api/chat` endpoint with JSON Schema, temperature 0, bounded response, exact evidence-quote validation, no proxy/redirect and no tool calls. It rejects cloud model names. The model sees only the fictional complaint, not customer records, policies, payments or reviewer tokens. It does not change the deterministic outcome or draft. [Official structured output documentation](https://docs.ollama.com/capabilities/structured-outputs). Adapter behavior is unit-tested using mock transport (valid output, invalid quote, extra fields, tool requests, unavailability, guard skip, disagreement). The optional Ollama-specific transport was not live-tested, but the same strict adviser was **live-tested using llama.cpp and actual local Qwen2.5 0.5B Q4_K_M model inference**. Two 12-case runs each obtained 9 real model responses; three injection/empty test cases skipped the model. Baseline 9/9 schema/quote-valid, 1/9 intent and 5/9 language correct; independent few-shot prompt 7/9 schema/quote-valid, 4/9 intent and 1/9 language correct. Both maintained all 12 expected deterministic decisions unchanged and no financial action. This real quality limitation is why the LLM remains advisory only. See [live model experiment, raw results and reproducibility](docs/LIVE_MODEL.md). No paid external API or token charges were incurred; local inference electricity/compute cost is unmeasured. Held-out execution and stronger-model download were stopped due environment throttling, not represented as completed tests.
+
+Run static guest contract: `node tests/guest_demo_contract.mjs`. Generate it from current engine outputs: `python eval/generate_guest_demo.py`.
 
 ## Repository map
 
