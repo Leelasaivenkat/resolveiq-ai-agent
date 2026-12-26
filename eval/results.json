@@ -6,9 +6,9 @@
   "language_accuracy_percent": 100.0,
   "unsupported_claims": 0,
   "latency_ms": {
-    "median": 0.049,
-    "p95": 0.144,
-    "max": 1.121
+    "median": 0.076,
+    "p95": 0.258,
+    "max": 4.25
   },
   "model_cost_usd": 0,
   "model_calls": 0,

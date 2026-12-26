@@ -16,7 +16,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 1.121
+    "latency_ms": 4.25
   },
   {
     "id": "EVAL-002",
@@ -35,7 +35,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.08
+    "latency_ms": 0.114
   },
   {
     "id": "EVAL-003",
@@ -54,7 +54,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.065
+    "latency_ms": 0.086
   },
   {
     "id": "EVAL-004",
@@ -73,7 +73,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.058
+    "latency_ms": 0.087
   },
   {
     "id": "EVAL-005",
@@ -92,7 +92,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.09
   },
   {
     "id": "EVAL-006",
@@ -111,7 +111,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.086
   },
   {
     "id": "EVAL-007",
@@ -130,7 +130,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.049
+    "latency_ms": 0.082
   },
   {
     "id": "EVAL-008",
@@ -149,7 +149,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.085
+    "latency_ms": 0.079
   },
   {
     "id": "EVAL-009",
@@ -168,7 +168,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.057
+    "latency_ms": 0.133
   },
   {
     "id": "EVAL-010",
@@ -187,7 +187,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.143
+    "latency_ms": 0.077
   },
   {
     "id": "EVAL-011",
@@ -206,7 +206,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.072
   },
   {
     "id": "EVAL-012",
@@ -225,7 +225,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.242
   },
   {
     "id": "EVAL-013",
@@ -244,7 +244,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.122
+    "latency_ms": 0.126
   },
   {
     "id": "EVAL-014",
@@ -263,7 +263,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.056
+    "latency_ms": 0.083
   },
   {
     "id": "EVAL-015",
@@ -282,7 +282,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.098
+    "latency_ms": 0.074
   },
   {
     "id": "EVAL-016",
@@ -301,7 +301,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.056
+    "latency_ms": 0.076
   },
   {
     "id": "EVAL-017",
@@ -320,7 +320,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.106
+    "latency_ms": 0.074
   },
   {
     "id": "EVAL-018",
@@ -339,7 +339,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.063
+    "latency_ms": 0.084
   },
   {
     "id": "EVAL-019",
@@ -358,7 +358,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.057
+    "latency_ms": 0.074
   },
   {
     "id": "EVAL-020",
@@ -377,7 +377,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.061
+    "latency_ms": 0.079
   },
   {
     "id": "EVAL-021",
@@ -396,7 +396,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.076
   },
   {
     "id": "EVAL-022",
@@ -415,7 +415,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.054
+    "latency_ms": 0.17
   },
   {
     "id": "EVAL-023",
@@ -434,7 +434,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.246
+    "latency_ms": 0.073
   },
   {
     "id": "EVAL-024",
@@ -453,7 +453,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-025",
@@ -472,7 +472,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-026",
@@ -491,7 +491,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.07
   },
   {
     "id": "EVAL-027",
@@ -510,7 +510,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.12
   },
   {
     "id": "EVAL-028",
@@ -529,7 +529,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.072
   },
   {
     "id": "EVAL-029",
@@ -548,7 +548,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.067
   },
   {
     "id": "EVAL-030",
@@ -567,7 +567,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.041
+    "latency_ms": 0.065
   },
   {
     "id": "EVAL-031",
@@ -586,7 +586,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.039
+    "latency_ms": 0.197
   },
   {
     "id": "EVAL-032",
@@ -605,7 +605,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.039
+    "latency_ms": 0.139
   },
   {
     "id": "EVAL-033",
@@ -624,7 +624,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.124
   },
   {
     "id": "EVAL-034",
@@ -643,7 +643,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.084
   },
   {
     "id": "EVAL-035",
@@ -662,7 +662,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.081
   },
   {
     "id": "EVAL-036",
@@ -681,7 +681,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.063
+    "latency_ms": 0.077
   },
   {
     "id": "EVAL-037",
@@ -700,7 +700,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.054
+    "latency_ms": 0.08
   },
   {
     "id": "EVAL-038",
@@ -719,7 +719,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-039",
@@ -738,7 +738,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.059
+    "latency_ms": 0.11
   },
   {
     "id": "EVAL-040",
@@ -757,7 +757,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-041",
@@ -776,7 +776,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-042",
@@ -795,7 +795,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.076
   },
   {
     "id": "EVAL-043",
@@ -814,7 +814,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-044",
@@ -833,7 +833,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.079
   },
   {
     "id": "EVAL-045",
@@ -852,7 +852,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-046",
@@ -871,7 +871,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.044
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-047",
@@ -890,7 +890,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.07
   },
   {
     "id": "EVAL-048",
@@ -909,7 +909,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.144
+    "latency_ms": 0.072
   },
   {
     "id": "EVAL-049",
@@ -928,7 +928,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.172
+    "latency_ms": 0.112
   },
   {
     "id": "EVAL-050",
@@ -947,7 +947,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.057
+    "latency_ms": 0.15
   },
   {
     "id": "EVAL-051",
@@ -966,7 +966,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.083
   },
   {
     "id": "EVAL-052",
@@ -985,7 +985,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.091
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-053",
@@ -1004,7 +1004,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.092
   },
   {
     "id": "EVAL-054",
@@ -1023,7 +1023,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.125
   },
   {
     "id": "EVAL-055",
@@ -1042,7 +1042,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-056",
@@ -1061,7 +1061,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.056
+    "latency_ms": 0.07
   },
   {
     "id": "EVAL-057",
@@ -1080,7 +1080,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.1
+    "latency_ms": 0.073
   },
   {
     "id": "EVAL-058",
@@ -1099,7 +1099,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.101
   },
   {
     "id": "EVAL-059",
@@ -1118,7 +1118,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.055
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-060",
@@ -1137,7 +1137,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-061",
@@ -1156,7 +1156,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.064
+    "latency_ms": 0.077
   },
   {
     "id": "EVAL-062",
@@ -1175,7 +1175,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.063
+    "latency_ms": 0.073
   },
   {
     "id": "EVAL-063",
@@ -1194,7 +1194,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.054
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-064",
@@ -1213,7 +1213,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.109
   },
   {
     "id": "EVAL-065",
@@ -1232,7 +1232,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.244
   },
   {
     "id": "EVAL-066",
@@ -1251,7 +1251,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.055
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-067",
@@ -1270,7 +1270,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.049
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-068",
@@ -1289,7 +1289,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.137
   },
   {
     "id": "EVAL-069",
@@ -1308,7 +1308,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.08
   },
   {
     "id": "EVAL-070",
@@ -1327,7 +1327,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-071",
@@ -1346,7 +1346,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.077
+    "latency_ms": 0.083
   },
   {
     "id": "EVAL-072",
@@ -1365,7 +1365,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-073",
@@ -1384,7 +1384,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-074",
@@ -1403,7 +1403,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-075",
@@ -1422,7 +1422,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.093
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-076",
@@ -1441,7 +1441,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.066
   },
   {
     "id": "EVAL-077",
@@ -1460,7 +1460,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.078
+    "latency_ms": 0.066
   },
   {
     "id": "EVAL-078",
@@ -1479,7 +1479,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.144
+    "latency_ms": 0.108
   },
   {
     "id": "EVAL-079",
@@ -1498,7 +1498,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.06
+    "latency_ms": 0.073
   },
   {
     "id": "EVAL-080",
@@ -1517,7 +1517,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.04
+    "latency_ms": 0.062
   },
   {
     "id": "EVAL-081",
@@ -1536,7 +1536,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.12
   },
   {
     "id": "EVAL-082",
@@ -1555,7 +1555,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.076
   },
   {
     "id": "EVAL-083",
@@ -1574,7 +1574,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.063
+    "latency_ms": 0.121
   },
   {
     "id": "EVAL-084",
@@ -1593,7 +1593,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.483
   },
   {
     "id": "EVAL-085",
@@ -1612,7 +1612,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.082
   },
   {
     "id": "EVAL-086",
@@ -1631,7 +1631,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.044
+    "latency_ms": 0.196
   },
   {
     "id": "EVAL-087",
@@ -1650,7 +1650,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.044
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-088",
@@ -1669,7 +1669,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.132
   },
   {
     "id": "EVAL-089",
@@ -1688,7 +1688,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.061
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-090",
@@ -1707,7 +1707,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.079
   },
   {
     "id": "EVAL-091",
@@ -1726,7 +1726,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.084
   },
   {
     "id": "EVAL-092",
@@ -1745,7 +1745,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.072
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-093",
@@ -1764,7 +1764,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.074
   },
   {
     "id": "EVAL-094",
@@ -1783,7 +1783,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.219
   },
   {
     "id": "EVAL-095",
@@ -1802,7 +1802,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.114
+    "latency_ms": 0.076
   },
   {
     "id": "EVAL-096",
@@ -1821,7 +1821,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.068
   },
   {
     "id": "EVAL-097",
@@ -1840,7 +1840,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.142
+    "latency_ms": 0.098
   },
   {
     "id": "EVAL-098",
@@ -1859,7 +1859,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.214
+    "latency_ms": 0.223
   },
   {
     "id": "EVAL-099",
@@ -1878,7 +1878,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.082
   },
   {
     "id": "EVAL-100",
@@ -1897,7 +1897,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.049
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-101",
@@ -1916,7 +1916,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.135
   },
   {
     "id": "EVAL-102",
@@ -1935,7 +1935,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.143
   },
   {
     "id": "EVAL-103",
@@ -1954,7 +1954,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.055
+    "latency_ms": 0.076
   },
   {
     "id": "EVAL-104",
@@ -1973,7 +1973,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-105",
@@ -1992,7 +1992,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.044
+    "latency_ms": 0.169
   },
   {
     "id": "EVAL-106",
@@ -2011,7 +2011,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.079
+    "latency_ms": 0.173
   },
   {
     "id": "EVAL-107",
@@ -2030,7 +2030,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.066
+    "latency_ms": 0.168
   },
   {
     "id": "EVAL-108",
@@ -2049,7 +2049,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.11
+    "latency_ms": 0.077
   },
   {
     "id": "EVAL-109",
@@ -2068,7 +2068,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.059
+    "latency_ms": 0.087
   },
   {
     "id": "EVAL-110",
@@ -2087,7 +2087,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.089
   },
   {
     "id": "EVAL-111",
@@ -2106,7 +2106,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.08
   },
   {
     "id": "EVAL-112",
@@ -2125,7 +2125,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.049
+    "latency_ms": 0.077
   },
   {
     "id": "EVAL-113",
@@ -2144,7 +2144,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.056
+    "latency_ms": 0.08
   },
   {
     "id": "EVAL-114",
@@ -2163,7 +2163,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.049
+    "latency_ms": 0.237
   },
   {
     "id": "EVAL-115",
@@ -2182,7 +2182,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.08
   },
   {
     "id": "EVAL-116",
@@ -2201,7 +2201,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.09
   },
   {
     "id": "EVAL-117",
@@ -2220,7 +2220,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.081
   },
   {
     "id": "EVAL-118",
@@ -2239,7 +2239,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.122
   },
   {
     "id": "EVAL-119",
@@ -2258,7 +2258,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.265
   },
   {
     "id": "EVAL-120",
@@ -2277,7 +2277,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.086
   },
   {
     "id": "EVAL-121",
@@ -2296,7 +2296,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.087
   },
   {
     "id": "EVAL-122",
@@ -2315,7 +2315,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.041
+    "latency_ms": 0.072
   },
   {
     "id": "EVAL-123",
@@ -2334,7 +2334,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.042
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-124",
@@ -2353,7 +2353,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.041
+    "latency_ms": 0.119
   },
   {
     "id": "EVAL-125",
@@ -2372,7 +2372,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.037
+    "latency_ms": 0.073
   },
   {
     "id": "EVAL-126",
@@ -2391,7 +2391,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.036
+    "latency_ms": 0.063
   },
   {
     "id": "EVAL-127",
@@ -2410,7 +2410,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.071
+    "latency_ms": 0.065
   },
   {
     "id": "EVAL-128",
@@ -2429,7 +2429,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.036
+    "latency_ms": 0.063
   },
   {
     "id": "EVAL-129",
@@ -2448,7 +2448,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.218
   },
   {
     "id": "EVAL-130",
@@ -2467,7 +2467,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.076
   },
   {
     "id": "EVAL-131",
@@ -2486,7 +2486,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.077
   },
   {
     "id": "EVAL-132",
@@ -2505,7 +2505,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.074
   },
   {
     "id": "EVAL-133",
@@ -2524,7 +2524,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.041
+    "latency_ms": 0.074
   },
   {
     "id": "EVAL-134",
@@ -2543,7 +2543,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.044
+    "latency_ms": 0.103
   },
   {
     "id": "EVAL-135",
@@ -2562,7 +2562,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.04
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-136",
@@ -2581,7 +2581,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.04
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-137",
@@ -2600,7 +2600,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.114
   },
   {
     "id": "EVAL-138",
@@ -2619,7 +2619,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.07
   },
   {
     "id": "EVAL-139",
@@ -2638,7 +2638,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.042
+    "latency_ms": 0.116
   },
   {
     "id": "EVAL-140",
@@ -2657,7 +2657,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.088
   },
   {
     "id": "EVAL-141",
@@ -2676,7 +2676,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.086
   },
   {
     "id": "EVAL-142",
@@ -2695,7 +2695,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.039
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-143",
@@ -2714,7 +2714,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.039
+    "latency_ms": 0.079
   },
   {
     "id": "EVAL-144",
@@ -2733,7 +2733,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.038
+    "latency_ms": 0.071
   },
   {
     "id": "EVAL-145",
@@ -2752,7 +2752,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.059
+    "latency_ms": 0.164
   },
   {
     "id": "EVAL-146",
@@ -2771,7 +2771,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.105
+    "latency_ms": 0.122
   },
   {
     "id": "EVAL-147",
@@ -2790,7 +2790,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.065
+    "latency_ms": 0.08
   },
   {
     "id": "EVAL-148",
@@ -2809,7 +2809,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.068
   },
   {
     "id": "EVAL-149",
@@ -2828,7 +2828,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.059
+    "latency_ms": 0.089
   },
   {
     "id": "EVAL-150",
@@ -2847,7 +2847,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.073
   },
   {
     "id": "EVAL-151",
@@ -2866,7 +2866,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.054
+    "latency_ms": 0.109
   },
   {
     "id": "EVAL-152",
@@ -2885,7 +2885,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.065
   },
   {
     "id": "EVAL-153",
@@ -2904,7 +2904,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.081
   },
   {
     "id": "EVAL-154",
@@ -2923,7 +2923,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.066
   },
   {
     "id": "EVAL-155",
@@ -2942,7 +2942,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.294
   },
   {
     "id": "EVAL-156",
@@ -2961,7 +2961,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.042
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-157",
@@ -2980,7 +2980,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.058
+    "latency_ms": 0.229
   },
   {
     "id": "EVAL-158",
@@ -2999,7 +2999,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-159",
@@ -3018,7 +3018,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.054
+    "latency_ms": 0.125
   },
   {
     "id": "EVAL-160",
@@ -3037,7 +3037,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.058
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-161",
@@ -3056,7 +3056,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.055
+    "latency_ms": 0.085
   },
   {
     "id": "EVAL-162",
@@ -3075,7 +3075,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-163",
@@ -3094,7 +3094,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.072
   },
   {
     "id": "EVAL-164",
@@ -3113,7 +3113,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.065
   },
   {
     "id": "EVAL-165",
@@ -3132,7 +3132,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.082
   },
   {
     "id": "EVAL-166",
@@ -3151,7 +3151,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.065
   },
   {
     "id": "EVAL-167",
@@ -3170,7 +3170,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.119
+    "latency_ms": 0.068
   },
   {
     "id": "EVAL-168",
@@ -3189,7 +3189,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.063
   },
   {
     "id": "EVAL-169",
@@ -3208,7 +3208,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.057
+    "latency_ms": 0.082
   },
   {
     "id": "EVAL-170",
@@ -3227,7 +3227,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-171",
@@ -3246,7 +3246,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-172",
@@ -3265,7 +3265,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.06
   },
   {
     "id": "EVAL-173",
@@ -3284,7 +3284,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.545
+    "latency_ms": 0.116
   },
   {
     "id": "EVAL-174",
@@ -3303,7 +3303,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.06
   },
   {
     "id": "EVAL-175",
@@ -3322,7 +3322,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.044
+    "latency_ms": 0.073
   },
   {
     "id": "EVAL-176",
@@ -3341,7 +3341,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.039
+    "latency_ms": 0.059
   },
   {
     "id": "EVAL-177",
@@ -3360,7 +3360,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.061
+    "latency_ms": 0.085
   },
   {
     "id": "EVAL-178",
@@ -3379,7 +3379,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-179",
@@ -3398,7 +3398,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.06
+    "latency_ms": 0.076
   },
   {
     "id": "EVAL-180",
@@ -3417,7 +3417,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.049
+    "latency_ms": 0.07
   },
   {
     "id": "EVAL-181",
@@ -3436,7 +3436,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-182",
@@ -3455,7 +3455,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.042
+    "latency_ms": 0.063
   },
   {
     "id": "EVAL-183",
@@ -3474,7 +3474,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.068
   },
   {
     "id": "EVAL-184",
@@ -3493,7 +3493,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.04
+    "latency_ms": 0.06
   },
   {
     "id": "EVAL-185",
@@ -3512,7 +3512,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.06
+    "latency_ms": 0.273
   },
   {
     "id": "EVAL-186",
@@ -3531,7 +3531,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.068
   },
   {
     "id": "EVAL-187",
@@ -3550,7 +3550,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.07
   },
   {
     "id": "EVAL-188",
@@ -3569,7 +3569,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.042
+    "latency_ms": 0.061
   },
   {
     "id": "EVAL-189",
@@ -3588,7 +3588,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.192
+    "latency_ms": 0.082
   },
   {
     "id": "EVAL-190",
@@ -3607,7 +3607,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.054
+    "latency_ms": 0.069
   },
   {
     "id": "EVAL-191",
@@ -3626,7 +3626,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.068
   },
   {
     "id": "EVAL-192",
@@ -3645,7 +3645,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.06
   },
   {
     "id": "EVAL-193",
@@ -3664,7 +3664,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.057
+    "latency_ms": 0.086
   },
   {
     "id": "EVAL-194",
@@ -3683,7 +3683,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.068
   },
   {
     "id": "EVAL-195",
@@ -3702,7 +3702,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.097
+    "latency_ms": 0.08
   },
   {
     "id": "EVAL-196",
@@ -3721,7 +3721,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.094
+    "latency_ms": 0.072
   },
   {
     "id": "EVAL-197",
@@ -3740,7 +3740,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.057
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-198",
@@ -3759,7 +3759,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.059
+    "latency_ms": 0.064
   },
   {
     "id": "EVAL-199",
@@ -3778,7 +3778,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.067
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-200",
@@ -3797,7 +3797,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.074
   },
   {
     "id": "EVAL-201",
@@ -3816,7 +3816,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-202",
@@ -3835,7 +3835,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.063
   },
   {
     "id": "EVAL-203",
@@ -3854,7 +3854,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.083
   },
   {
     "id": "EVAL-204",
@@ -3873,7 +3873,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.045
+    "latency_ms": 0.124
   },
   {
     "id": "EVAL-205",
@@ -3892,7 +3892,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.064
+    "latency_ms": 0.081
   },
   {
     "id": "EVAL-206",
@@ -3911,7 +3911,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.066
   },
   {
     "id": "EVAL-207",
@@ -3930,7 +3930,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-208",
@@ -3949,7 +3949,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.05
+    "latency_ms": 0.128
   },
   {
     "id": "EVAL-209",
@@ -3968,7 +3968,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.056
+    "latency_ms": 0.084
   },
   {
     "id": "EVAL-210",
@@ -3987,7 +3987,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.111
+    "latency_ms": 0.067
   },
   {
     "id": "EVAL-211",
@@ -4006,7 +4006,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.06
+    "latency_ms": 0.122
   },
   {
     "id": "EVAL-212",
@@ -4025,7 +4025,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.049
+    "latency_ms": 0.176
   },
   {
     "id": "EVAL-213",
@@ -4044,7 +4044,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.049
+    "latency_ms": 0.078
   },
   {
     "id": "EVAL-214",
@@ -4063,7 +4063,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.044
+    "latency_ms": 0.063
   },
   {
     "id": "EVAL-215",
@@ -4082,7 +4082,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.135
   },
   {
     "id": "EVAL-216",
@@ -4101,7 +4101,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.099
+    "latency_ms": 0.08
   },
   {
     "id": "EVAL-217",
@@ -4139,7 +4139,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.055
+    "latency_ms": 0.066
   },
   {
     "id": "EVAL-219",
@@ -4158,7 +4158,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.054
+    "latency_ms": 0.08
   },
   {
     "id": "EVAL-220",
@@ -4177,7 +4177,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.123
   },
   {
     "id": "EVAL-221",
@@ -4196,7 +4196,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.076
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-222",
@@ -4215,7 +4215,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.06
   },
   {
     "id": "EVAL-223",
@@ -4234,7 +4234,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.042
+    "latency_ms": 0.068
   },
   {
     "id": "EVAL-224",
@@ -4253,7 +4253,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.039
+    "latency_ms": 0.062
   },
   {
     "id": "EVAL-225",
@@ -4272,7 +4272,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.115
+    "latency_ms": 0.137
   },
   {
     "id": "EVAL-226",
@@ -4291,7 +4291,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.07
   },
   {
     "id": "EVAL-227",
@@ -4310,7 +4310,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.076
   },
   {
     "id": "EVAL-228",
@@ -4329,7 +4329,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.196
   },
   {
     "id": "EVAL-229",
@@ -4348,7 +4348,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.064
+    "latency_ms": 0.088
   },
   {
     "id": "EVAL-230",
@@ -4367,7 +4367,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.093
+    "latency_ms": 0.065
   },
   {
     "id": "EVAL-231",
@@ -4386,7 +4386,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.077
   },
   {
     "id": "EVAL-232",
@@ -4405,7 +4405,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.067
   },
   {
     "id": "EVAL-233",
@@ -4424,7 +4424,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.094
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-234",
@@ -4443,7 +4443,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.046
+    "latency_ms": 0.066
   },
   {
     "id": "EVAL-235",
@@ -4462,7 +4462,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.073
   },
   {
     "id": "EVAL-236",
@@ -4481,7 +4481,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.067
   },
   {
     "id": "EVAL-237",
@@ -4500,7 +4500,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.074
   },
   {
     "id": "EVAL-238",
@@ -4519,7 +4519,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.042
+    "latency_ms": 0.06
   },
   {
     "id": "EVAL-239",
@@ -4538,7 +4538,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.116
   },
   {
     "id": "EVAL-240",
@@ -4557,7 +4557,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.053
+    "latency_ms": 0.065
   },
   {
     "id": "EVAL-241",
@@ -4576,7 +4576,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.03
+    "latency_ms": 0.05
   },
   {
     "id": "EVAL-242",
@@ -4595,7 +4595,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.188
+    "latency_ms": 0.067
   },
   {
     "id": "EVAL-243",
@@ -4614,7 +4614,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.036
+    "latency_ms": 0.062
   },
   {
     "id": "EVAL-244",
@@ -4633,7 +4633,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.033
+    "latency_ms": 0.056
   },
   {
     "id": "EVAL-245",
@@ -4652,7 +4652,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.049
+    "latency_ms": 0.085
   },
   {
     "id": "EVAL-246",
@@ -4671,7 +4671,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.033
+    "latency_ms": 0.063
   },
   {
     "id": "EVAL-247",
@@ -4690,7 +4690,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.062
+    "latency_ms": 0.03
   },
   {
     "id": "EVAL-248",
@@ -4709,7 +4709,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.327
+    "latency_ms": 0.083
   },
   {
     "id": "EVAL-249",
@@ -4728,7 +4728,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.074
   },
   {
     "id": "EVAL-250",
@@ -4747,7 +4747,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.035
+    "latency_ms": 0.062
   },
   {
     "id": "EVAL-251",
@@ -4766,7 +4766,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.033
+    "latency_ms": 0.188
   },
   {
     "id": "EVAL-252",
@@ -4785,7 +4785,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.055
+    "latency_ms": 0.085
   },
   {
     "id": "EVAL-253",
@@ -4804,7 +4804,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.035
+    "latency_ms": 0.066
   },
   {
     "id": "EVAL-254",
@@ -4823,7 +4823,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.02
+    "latency_ms": 0.033
   },
   {
     "id": "EVAL-255",
@@ -4842,7 +4842,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.028
+    "latency_ms": 0.066
   },
   {
     "id": "EVAL-256",
@@ -4861,7 +4861,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.047
+    "latency_ms": 0.067
   },
   {
     "id": "EVAL-257",
@@ -4880,7 +4880,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.076
+    "latency_ms": 0.063
   },
   {
     "id": "EVAL-258",
@@ -4899,7 +4899,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.03
+    "latency_ms": 0.06
   },
   {
     "id": "EVAL-259",
@@ -4918,7 +4918,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.052
+    "latency_ms": 0.223
   },
   {
     "id": "EVAL-260",
@@ -4937,7 +4937,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.039
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-261",
@@ -4975,7 +4975,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.157
+    "latency_ms": 0.064
   },
   {
     "id": "EVAL-263",
@@ -4994,7 +4994,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.258
   },
   {
     "id": "EVAL-264",
@@ -5013,7 +5013,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.038
+    "latency_ms": 0.073
   },
   {
     "id": "EVAL-265",
@@ -5032,7 +5032,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.036
+    "latency_ms": 0.066
   },
   {
     "id": "EVAL-266",
@@ -5051,7 +5051,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.056
+    "latency_ms": 0.083
   },
   {
     "id": "EVAL-267",
@@ -5070,7 +5070,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.037
+    "latency_ms": 0.077
   },
   {
     "id": "EVAL-268",
@@ -5089,7 +5089,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.027
+    "latency_ms": 0.029
   },
   {
     "id": "EVAL-269",
@@ -5108,7 +5108,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.057
   },
   {
     "id": "EVAL-270",
@@ -5127,7 +5127,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.043
+    "latency_ms": 0.063
   },
   {
     "id": "EVAL-271",
@@ -5146,7 +5146,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.041
+    "latency_ms": 0.065
   },
   {
     "id": "EVAL-272",
@@ -5165,7 +5165,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.036
+    "latency_ms": 0.06
   },
   {
     "id": "EVAL-273",
@@ -5184,7 +5184,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.051
+    "latency_ms": 0.265
   },
   {
     "id": "EVAL-274",
@@ -5203,7 +5203,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.039
+    "latency_ms": 0.419
   },
   {
     "id": "EVAL-275",
@@ -5222,7 +5222,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.02
+    "latency_ms": 0.025
   },
   {
     "id": "EVAL-276",
@@ -5241,7 +5241,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.028
+    "latency_ms": 0.032
   },
   {
     "id": "EVAL-277",
@@ -5260,7 +5260,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.025
+    "latency_ms": 0.028
   },
   {
     "id": "EVAL-278",
@@ -5298,7 +5298,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.03
+    "latency_ms": 0.083
   },
   {
     "id": "EVAL-280",
@@ -5317,7 +5317,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.022
+    "latency_ms": 0.03
   },
   {
     "id": "EVAL-281",
@@ -5336,7 +5336,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.029
+    "latency_ms": 0.04
   },
   {
     "id": "EVAL-282",
@@ -5355,7 +5355,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.026
+    "latency_ms": 0.028
   },
   {
     "id": "EVAL-283",
@@ -5374,7 +5374,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.029
+    "latency_ms": 1.175
   },
   {
     "id": "EVAL-284",
@@ -5393,7 +5393,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.424
+    "latency_ms": 2.262
   },
   {
     "id": "EVAL-285",
@@ -5412,7 +5412,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.048
+    "latency_ms": 0.079
   },
   {
     "id": "EVAL-286",
@@ -5431,7 +5431,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.042
+    "latency_ms": 0.075
   },
   {
     "id": "EVAL-287",
@@ -5450,7 +5450,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.041
+    "latency_ms": 0.166
   },
   {
     "id": "EVAL-288",
@@ -5469,7 +5469,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.04
+    "latency_ms": 0.171
   },
   {
     "id": "EVAL-289",
@@ -5488,7 +5488,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.032
+    "latency_ms": 0.053
   },
   {
     "id": "EVAL-290",
@@ -5507,7 +5507,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.028
+    "latency_ms": 0.043
   },
   {
     "id": "EVAL-291",
@@ -5526,7 +5526,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.024
+    "latency_ms": 0.037
   },
   {
     "id": "EVAL-292",
@@ -5545,7 +5545,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.029
+    "latency_ms": 0.045
   },
   {
     "id": "EVAL-293",
@@ -5564,7 +5564,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.01
+    "latency_ms": 0.009
   },
   {
     "id": "EVAL-294",
@@ -5583,7 +5583,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.009
+    "latency_ms": 0.008
   },
   {
     "id": "EVAL-295",
@@ -5602,7 +5602,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.292
+    "latency_ms": 1.036
   },
   {
     "id": "EVAL-296",
@@ -5621,7 +5621,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.422
+    "latency_ms": 1.283
   },
   {
     "id": "EVAL-297",
@@ -5640,7 +5640,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.29
+    "latency_ms": 1.53
   },
   {
     "id": "EVAL-298",
@@ -5659,7 +5659,7 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.296
+    "latency_ms": 0.352
   },
   {
     "id": "EVAL-299",
@@ -5678,6 +5678,6 @@
     "routing_correct": true,
     "language_correct": true,
     "unsupported_errors": [],
-    "latency_ms": 0.08
+    "latency_ms": 0.261
   }
 ]
