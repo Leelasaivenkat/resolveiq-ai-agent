@@ -1,0 +1,1 @@
+PASS: UI DOM contract + live HTTP — initial duplicate, note validation, reviewer approval, pending rerun, stale status clearing, audit, benchmark navigation, account scope, missing reference.

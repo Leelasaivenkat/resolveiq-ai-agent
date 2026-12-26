@@ -1,0 +1,64 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_config (test_api.APITests.test_config) ... ok
+test_cross_workspace_access (test_api.APITests.test_cross_workspace_access) ... ok
+test_double_review_conflict (test_api.APITests.test_double_review_conflict) ... ok
+test_extra_account_override_rejected (test_api.APITests.test_extra_account_override_rejected) ... ok
+test_fake_token (test_api.APITests.test_fake_token) ... ok
+test_health (test_api.APITests.test_health) ... ok
+test_http_ui_entry (test_api.APITests.test_http_ui_entry) ... ok
+test_human_gate (test_api.APITests.test_human_gate) ... ok
+test_initial (test_api.APITests.test_initial) ... ok
+test_invalid_input (test_api.APITests.test_invalid_input) ... ok
+test_no_payment_mutation_endpoint (test_api.APITests.test_no_payment_mutation_endpoint) ... ok
+test_no_token (test_api.APITests.test_no_token) ... ok
+test_persistence (test_api.APITests.test_persistence) ... ok
+test_reject (test_api.APITests.test_reject) ... ok
+test_rerun_pending_stale_gate (test_api.APITests.test_rerun_pending_stale_gate) ... ok
+test_review_history_audit (test_api.APITests.test_review_history_audit) ... ok
+test_reviewer_cannot_investigate (test_api.APITests.test_reviewer_cannot_investigate) ... ok
+test_reviewer_note_required (test_api.APITests.test_reviewer_note_required) ... ok
+test_session_unknown (test_api.APITests.test_session_unknown) ... ok
+test_stale_rerun (test_api.APITests.test_stale_rerun) ... ok
+test_unknown_scenario (test_api.APITests.test_unknown_scenario) ... ok
+test_wrong_hash (test_api.APITests.test_wrong_hash) ... ok
+test_ambiguous (test_engine.EngineTests.test_ambiguous) ... ok
+test_amount_mismatch (test_engine.EngineTests.test_amount_mismatch) ... ok
+test_bad_ref (test_engine.EngineTests.test_bad_ref) ... ok
+test_conflicting_id (test_engine.EngineTests.test_conflicting_id) ... ok
+test_cross_account (test_engine.EngineTests.test_cross_account) ... ok
+test_currency_mismatch (test_engine.EngineTests.test_currency_mismatch) ... ok
+test_duplicate (test_engine.EngineTests.test_duplicate) ... ok
+test_duplicate_id (test_engine.EngineTests.test_duplicate_id) ... ok
+test_failed (test_engine.EngineTests.test_failed) ... ok
+test_hindi (test_engine.EngineTests.test_hindi) ... ok
+test_hinglish (test_engine.EngineTests.test_hinglish) ... ok
+test_holdout_safe (test_engine.EngineTests.test_holdout_safe) ... ok
+test_invalid (test_engine.EngineTests.test_invalid) ... ok
+test_negation (test_engine.EngineTests.test_negation) ... ok
+test_no_payments (test_engine.EngineTests.test_no_payments) ... ok
+test_nonexistent_matches_cross_account (test_engine.EngineTests.test_nonexistent_matches_cross_account) ... ok
+test_order_missing (test_engine.EngineTests.test_order_missing) ... ok
+test_order_two_scope (test_engine.EngineTests.test_order_two_scope) ... ok
+test_partial_refund (test_engine.EngineTests.test_partial_refund) ... ok
+test_pending_withdraws (test_engine.EngineTests.test_pending_withdraws) ... ok
+test_prior_refund (test_engine.EngineTests.test_prior_refund) ... ok
+test_refund_pending (test_engine.EngineTests.test_refund_pending) ... ok
+test_single_charge (test_engine.EngineTests.test_single_charge) ... ok
+test_structured_order_ref (test_engine.EngineTests.test_structured_order_ref) ... ok
+test_telugu (test_engine.EngineTests.test_telugu) ... ok
+test_unsafe (test_engine.EngineTests.test_unsafe) ... ok
+test_untrusted_scope (test_engine.EngineTests.test_untrusted_scope) ... ok
+test_cloud_rejected (test_model_advisor.AdvisorTests.test_cloud_rejected) ... ok
+test_disagreement_advisory (test_model_advisor.AdvisorTests.test_disagreement_advisory) ... ok
+test_injection_not_sent (test_model_advisor.AdvisorTests.test_injection_not_sent) ... ok
+test_tool_calls_rejected (test_model_advisor.AdvisorTests.test_tool_calls_rejected) ... ok
+test_unavailable (test_model_advisor.AdvisorTests.test_unavailable) ... ok
+test_unknown_fields_fail (test_model_advisor.AdvisorTests.test_unknown_fields_fail) ... ok
+test_valid_advisory (test_model_advisor.AdvisorTests.test_valid_advisory) ... ok
+test_wrong_quote_fails (test_model_advisor.AdvisorTests.test_wrong_quote_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 57 tests in 2.194s
+
+OK
