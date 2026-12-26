@@ -64,8 +64,11 @@ test_unknown_fields_fail (test_model_advisor.AdvisorTests.test_unknown_fields_fa
 test_unknown_prompt_variant (test_model_advisor.AdvisorTests.test_unknown_prompt_variant) ... ok
 test_valid_advisory (test_model_advisor.AdvisorTests.test_valid_advisory) ... ok
 test_wrong_quote_fails (test_model_advisor.AdvisorTests.test_wrong_quote_fails) ... ok
+test_additional_counterexamples (test_safety_regression.SafetyRegression.test_additional_counterexamples) ... ok
+test_extra_case_never_weakens_scope_or_settlement (test_safety_regression.SafetyRegression.test_extra_case_never_weakens_scope_or_settlement) ... ok
+test_frozen_case_labels_and_no_scope_retrieval (test_safety_regression.SafetyRegression.test_frozen_case_labels_and_no_scope_retrieval) ... ok
 
 ----------------------------------------------------------------------
-Ran 64 tests in 0.685s
+Ran 67 tests in 0.780s
 
 OK
