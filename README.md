@@ -29,14 +29,14 @@ First start needs internet for dependency installation unless already cached; su
 
 ## No-install guest demo
 
-[Open/download the static guest simulation](docs/guest-demo.html) (if browsing a repository without Pages, download and open this file locally). It contains two computed fictional evidence states, a human-review checkbox, approve/reject and revision history. It performs no network calls, has no account or uploads, and is not the actual backend or live LLM. A separate JS contract test passed; see [guest result](eval/guest-demo-contract-results.txt).
+[Open the hosted guest simulation](https://leelasaivenkat.github.io/resolveiq-ai-agent/guest-demo.html) · [Download HTML](docs/guest-demo.html) (if browsing a repository without Pages, download and open this file locally). It contains all twelve computed fictional evidence states, a human-review checkbox, approve/reject and revision history. It performs no network calls, has no account or uploads, and is not the actual backend or live LLM. A separate JS contract test passed; see [guest result](eval/guest-demo-contract-results.txt).
 
 ## Two-minute walkthrough
 
 1. Keep the default mixed Telugu/English complaint and open **Matching policy**. Verify one order worth ₹2,499, two successful transactions TXN-67301/TXN-67302 and no prior refund. Potential extra charge: ₹2,499, **review only**.
 2. Read the citations in the draft, including POL-PAY-01. Write a reviewer note (“Both transaction IDs match the order; no previous refund appears”) and select **Approve draft**. This only updates review status for revision 1.
 3. Change the **Payment ledger fixture** to **Second charge pending**. Rerun. Revision 2 has no confirmed excess; policy becomes POL-PAY-02; the old approval is not carried forward.
-4. Open **Audit trail** to inspect the distinct actor, action, revision, timestamp and hash chain. Then open Evaluation to inspect measured performance and five conservative misses.
+4. Open **Audit trail** to inspect the distinct actor, action, revision, timestamp and hash chain. Then open Evaluation to inspect measured performance and current benchmark results.
 
 More test scenarios: matching completed refund, pending/partial refund, failed payment, mismatched currency/amount, repeated transaction ID, inconsistent status, missing and single payment. Try the second demo account with ORD-89210: the result reveals no order/payment evidence. Remove all order references: the workflow asks for one rather than guessing.
 
@@ -54,14 +54,14 @@ More test scenarios: matching completed refund, pending/partial refund, failed p
 | Metric | Result |
 |---|---:|
 | Labelled synthetic fixture/utterance combinations | 299 |
-| Correct evidence decisions | 294 / 299 (98.33%) |
-| Correct action routing | 294 / 299 (98.33%) |
+| Correct evidence decisions | 299 / 299 (100%) |
+| Correct action routing | 299 / 299 (100%) |
 | Language label agreement on this fixed set | 299 / 299 (100%) |
 | Unsupported structured claim/reference checks | 0 |
-| Automated tests | 62 / 62 |
+| Automated tests | 64 / 64 |
 | Offline model calls / model API charges | 0 / $0 |
 
-The benchmark intentionally keeps five held-out paraphrases outside the phrase lexicon. All five safely abstain and escalate rather than falsely claiming a duplicate. This is **not** a general multilingual NLP score or independent human-reviewed translation assessment. The fixtures and benchmark are AI-assisted synthetic combinations; many share the same ledger structure. The evaluator checks records, source IDs, monetary recommendation and safety flags, not every possible nuance of natural language. See [evaluation method](docs/EVALUATION.md), [raw cases](eval/cases.json), [case-by-case results](eval/case_results.json), [summary including runtime](eval/results.json) and [test output](eval/test-results.txt).
+The original benchmark returned 294/299, with five conservative abstentions. The compositional matcher now recognizes those five previously missed examples, yielding 299/299 on the known dataset. This is regression coverage, not a held-out estimate. A separate synthetic challenge suite adds 15 varied complaint labels and two scope/settlement safeguards; all passed. This is **not** a general multilingual NLP score or independent human-reviewed translation assessment. The fixtures and benchmark are AI-assisted synthetic combinations; many share the same ledger structure. The evaluator checks records, source IDs, monetary recommendation and safety flags, not every possible nuance of natural language. See [evaluation method](docs/EVALUATION.md), [raw cases](eval/cases.json), [case-by-case results](eval/case_results.json), [summary including runtime](eval/results.json) and [test output](eval/latest-regression-output.txt).
 
 ```bash
 python eval/make_cases.py
@@ -73,7 +73,7 @@ python eval/demo_evidence.py
 
 To run the separate JavaScript DOM contract test (no real browser, Node 24+), start a second local server with `python -m uvicorn resolveiq.app:app --host 127.0.0.1 --port 8764`, then from another terminal run `node tests/ui_contract.mjs`. This uses fictional cases only.
 
-Successful unittest output ends with `Ran 62 tests` and `OK`. Backend tests execute FastAPI's HTTP interface via TestClient (homepage, static assets, API, permissions, revisions, decision approval). A JavaScript DOM contract harness also passed against the live loopback Uvicorn server (actual HTTP API calls: initial duplicate, note validation, approval, pending rerun, audit, evaluation, account isolation and missing reference). See [UI contract result](eval/ui-contract-results.txt). **A full Chromium/browser screenshot and live browser interaction were not verified in the build environment**: the local Chromium executable was missing and the separate cloud browser could not reach localhost. The image above is generated directly from engine outputs, not an invented screenshot. No published hosted guest link or video is claimed.
+Successful unittest output ends with `Ran 64 tests` and `OK`. Backend tests execute FastAPI's HTTP interface via TestClient (homepage, static assets, API, permissions, revisions, decision approval). A JavaScript DOM contract harness also passed against the live loopback Uvicorn server (actual HTTP API calls: initial duplicate, note validation, approval, pending rerun, audit, evaluation, account isolation and missing reference). See [UI contract result](eval/ui-contract-results.txt). **A full Chromium/browser screenshot and live browser interaction were not verified in the build environment**: the local Chromium executable was missing and the separate cloud browser could not reach localhost. The image above is generated directly from engine outputs, not an invented screenshot. The published guest demo is linked above; this local validation does not include visual browser testing.
 
 ## Optional model experiment
 
@@ -96,13 +96,13 @@ data/        fictional fixtures and decision-indexed policy passages
 web/         real interactive UI and generated benchmark summary
 tests/       engine, FastAPI, access-control, review and model-adapter tests
 eval/        labelled cases, evaluator, full results, test output, preview generator
-docs/        architecture, data dictionary, acceptance tests, interview walkthrough
+docs/        architecture, data dictionary, acceptance tests
 ```
 
-[Architecture and decisions](docs/ARCHITECTURE.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Acceptance tests](docs/UAT.md) · [Interview guide](docs/INTERVIEW_GUIDE.md) · [Evaluation](docs/EVALUATION.md)
+[Architecture and decisions](docs/ARCHITECTURE.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Acceptance tests](docs/UAT.md) · [Evaluation](docs/EVALUATION.md)
 
 ## Contribution, limits and next steps
 
-Portfolio owner: Leela Sai Venkat Vamupalli. This was newly developed as an **AI-assisted portfolio demonstration**, based on the user's project brief; it is not previous employer work, real customer data, or proof of independent production engineering experience. The owner should rehearse the walkthrough, inspect the code and run the tests before claiming or explaining their own specific contributions. No fictitious impact, customer deployment or production compliance is asserted.
+Portfolio owner: Leela Sai Venkat Vamupalli. This was newly developed as an **AI-assisted portfolio demonstration**, based on the user's project brief; it is not previous employer work, real customer data, or proof of independent production engineering experience. The owner supplied the portfolio brief and priorities. Substantial implementation was AI-assisted; independently completed technical work has not yet been documented. No fictitious impact, customer deployment or production compliance is asserted.
 
 Future work: production OIDC/session expiry and independently authorized human reviewers, real tenant-level authorization/security reviews, PostgreSQL, redacted event telemetry, multilingual labelled human evaluation, CI, live model regression and semantic policy retrieval, approved read-only payment connector, accessibility review and external audit storage. Keep actual refunds and messages outside the agent; operating teams own payment decisions.
