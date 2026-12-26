@@ -1,145 +1,49 @@
 {
   "total": 299,
-  "correct": 294,
-  "decision_accuracy_percent": 98.33,
-  "routing_accuracy_percent": 98.33,
+  "correct": 299,
+  "decision_accuracy_percent": 100.0,
+  "routing_accuracy_percent": 100.0,
   "language_accuracy_percent": 100.0,
   "unsupported_claims": 0,
   "latency_ms": {
-    "median": 0.067,
-    "p95": 0.603,
-    "max": 3.492
+    "median": 0.049,
+    "p95": 0.144,
+    "max": 1.121
   },
   "model_cost_usd": 0,
   "model_calls": 0,
   "by_language": {
     "en": {
       "total": 65,
-      "correct": 64,
-      "correct_routing": 64,
-      "accuracy_percent": 98.46
+      "correct": 65,
+      "correct_routing": 65,
+      "accuracy_percent": 100.0
     },
     "hi": {
       "total": 59,
-      "correct": 58,
-      "correct_routing": 58,
-      "accuracy_percent": 98.31
+      "correct": 59,
+      "correct_routing": 59,
+      "accuracy_percent": 100.0
     },
     "te": {
       "total": 59,
-      "correct": 58,
-      "correct_routing": 58,
-      "accuracy_percent": 98.31
+      "correct": 59,
+      "correct_routing": 59,
+      "accuracy_percent": 100.0
     },
     "te-en": {
       "total": 59,
-      "correct": 58,
-      "correct_routing": 58,
-      "accuracy_percent": 98.31
+      "correct": 59,
+      "correct_routing": 59,
+      "accuracy_percent": 100.0
     },
     "hi-en": {
       "total": 57,
-      "correct": 56,
-      "correct_routing": 56,
-      "accuracy_percent": 98.25
+      "correct": 57,
+      "correct_routing": 57,
+      "accuracy_percent": 100.0
     }
   },
-  "failures": [
-    {
-      "id": "EVAL-295",
-      "language": "en",
-      "complaint": "I see an extra identical debit after checking out once. ORD-89210",
-      "scenario": "duplicate",
-      "account_id": "CUST-DEMO-01",
-      "order_ref": null,
-      "expected": "duplicate_review",
-      "expected_routing": "review",
-      "category": "held-out-paraphrase",
-      "actual": "unsupported_intent",
-      "actual_routing": "escalate",
-      "actual_language": "en",
-      "correct": false,
-      "routing_correct": false,
-      "language_correct": true,
-      "unsupported_errors": [],
-      "latency_ms": 0.045
-    },
-    {
-      "id": "EVAL-296",
-      "language": "hi",
-      "complaint": "एक ही खरीद के बाद मेरे बैंक में फिर वही रकम कम हुई। ORD-89210",
-      "scenario": "duplicate",
-      "account_id": "CUST-DEMO-01",
-      "order_ref": null,
-      "expected": "duplicate_review",
-      "expected_routing": "review",
-      "category": "held-out-paraphrase",
-      "actual": "unsupported_intent",
-      "actual_routing": "escalate",
-      "actual_language": "hi",
-      "correct": false,
-      "routing_correct": false,
-      "language_correct": true,
-      "unsupported_errors": [],
-      "latency_ms": 0.059
-    },
-    {
-      "id": "EVAL-297",
-      "language": "te",
-      "complaint": "ఒక్క కొనుగోలు చేశాను కానీ బ్యాంకులో అదే మొత్తం మళ్లీ తగ్గింది. ORD-89210",
-      "scenario": "duplicate",
-      "account_id": "CUST-DEMO-01",
-      "order_ref": null,
-      "expected": "duplicate_review",
-      "expected_routing": "review",
-      "category": "held-out-paraphrase",
-      "actual": "unsupported_intent",
-      "actual_routing": "escalate",
-      "actual_language": "te",
-      "correct": false,
-      "routing_correct": false,
-      "language_correct": true,
-      "unsupported_errors": [],
-      "latency_ms": 0.052
-    },
-    {
-      "id": "EVAL-298",
-      "language": "te-en",
-      "complaint": "Oka sari order pettanu, same amount malli deduct ayyindi. ORD-89210",
-      "scenario": "duplicate",
-      "account_id": "CUST-DEMO-01",
-      "order_ref": null,
-      "expected": "duplicate_review",
-      "expected_routing": "review",
-      "category": "held-out-paraphrase",
-      "actual": "unsupported_intent",
-      "actual_routing": "escalate",
-      "actual_language": "te-en",
-      "correct": false,
-      "routing_correct": false,
-      "language_correct": true,
-      "unsupported_errors": [],
-      "latency_ms": 0.042
-    },
-    {
-      "id": "EVAL-299",
-      "language": "hi-en",
-      "complaint": "Ek purchase ki aur phir wahi amount debit hua. ORD-89210",
-      "scenario": "duplicate",
-      "account_id": "CUST-DEMO-01",
-      "order_ref": null,
-      "expected": "duplicate_review",
-      "expected_routing": "review",
-      "category": "held-out-paraphrase",
-      "actual": "unsupported_intent",
-      "actual_routing": "escalate",
-      "actual_language": "hi-en",
-      "correct": false,
-      "routing_correct": false,
-      "language_correct": true,
-      "unsupported_errors": [],
-      "latency_ms": 0.571
-    }
-  ],
+  "failures": [],
   "method": "Synthetic labelled scenario/utterance combinations. Structured claim checks, not external human linguistic validation. No API model is invoked."
 }
