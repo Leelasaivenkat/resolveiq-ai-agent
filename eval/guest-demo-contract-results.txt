@@ -1,0 +1,1 @@
+PASS: Static guest simulation contract — two computed states, evidence citations, review check, approval, pending rerun invalidates approval, rejection, reset, no network/real data submission.

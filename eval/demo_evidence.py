@@ -25,7 +25,7 @@ for idx,r in enumerate([a,b]):
  text(x+25,506,"REFUNDS: no prior refund in fixture",14,"#62758a","700")
  text(x+25,539,"CITED RULE: "+r["policy"]["id"],15,"#087e79","700")
  text(x+25,568,"Human review only · no refund or outgoing message",14,"#62758a")
-for i,(label,val) in enumerate([("LABELLED CASES",metrics["total"]),("DECISION ACCURACY",str(metrics["decision_accuracy_percent"])+"%"),("UNSUPPORTED STRUCTURED CLAIMS",metrics["unsupported_claims"]),("AUTOMATED TESTS","57 / 57")]):
+for i,(label,val) in enumerate([("LABELLED CASES",metrics["total"]),("DECISION ACCURACY",str(metrics["decision_accuracy_percent"])+"%"),("UNSUPPORTED STRUCTURED CLAIMS",metrics["unsupported_claims"]),("AUTOMATED TESTS","62 / 62")]):
  x=45+i*346;rect(x,620,314,100);text(x+19,649,label,11,"#62758a","700");text(x+19,692,val,31,"#087e79","700")
 svg.append('</svg>')
 (ROOT/"docs/demo-evidence.svg").write_text("".join(svg),encoding="utf8")
