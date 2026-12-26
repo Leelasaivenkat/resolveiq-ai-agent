@@ -8,7 +8,7 @@ const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 assert(!/\b(?:fetch|XMLHttpRequest|WebSocket)\s*\(/.test(script));
 assert(!/<script[^>]+src=/.test(html));assert(!/<form[\s>]/.test(html));assert(!/type="file"/.test(html));
 const fixtures=JSON.parse(fixtureText);
-assert.deepEqual(Object.keys(fixtures),["duplicate","pending"]);
+assert.equal(Object.keys(fixtures).length,12);
 assert.equal(fixtures.duplicate.potential_excess_minor,249900);assert.equal(fixtures.pending.potential_excess_minor,null);
 for(const s of Object.values(fixtures))assert.equal(s.financial_actions,false);
 class Node{
@@ -29,5 +29,6 @@ n("approve").fire("click");assert.equal(n("review-status").textContent,"PENDING"
 n("checked").checked=true;n("checked").fire("change");n("approve").fire("click");assert.equal(n("review-status").textContent,"APPROVED");
 n("pending").fire("click");assert.equal(n("decision-title").textContent,"Settlement not verified");assert.equal(n("amount").textContent,"Not confirmed");assert.equal(n("review-status").textContent,"PENDING");assert.equal(n("approve").disabled,true);assert.equal(n("revision").textContent,"2");assert.match(n("audit").textContent,/approved/);
 n("checked").checked=true;n("checked").fire("change");n("reject").fire("click");assert.equal(n("review-status").textContent,"REJECTED");
+for(const [name,fixture] of Object.entries(fixtures)){n(name).fire("click");assert.equal(n("decision-title").textContent,fixture.title);assert.equal(n("transactions").children.length,fixture.payments.length);for(const refund of fixture.refunds)assert.match(n("refunds").textContent,new RegExp(refund.id));if(!fixture.refunds.length)assert.match(n("refunds").textContent,/No refund/);assert.equal(n("review-status").textContent,"PENDING");assert.equal(n("approve").disabled,true)}
 n("reset").fire("click");assert.equal(n("revision").textContent,"1");assert.equal(n("audit").children.length,1);assert.equal(n("review-status").textContent,"PENDING");
-console.log("PASS: Static guest simulation contract — two computed states, evidence citations, review check, approval, pending rerun invalidates approval, rejection, reset, no network/real data submission.");
+console.log("PASS: Static guest simulation contract — twelve computed states, evidence citations, review check, approval, pending rerun invalidates approval, rejection, reset, no network/real data submission.");

@@ -4,7 +4,7 @@
 
 `eval/run_eval.py` compares exact decision and routing labels, language routing, retrieved records against fixture rows, citation IDs and draft presence, amount recommendation, synthetic ownership and absence of financial action. Structured claim integrity is not a general hallucination score. Median/p95/max latency is measured using perf_counter around the engine only, not HTTP or UI. No network model calls exist in the default benchmark, so model API charges are $0; no claim about compute/electricity or comparative model pricing.
 
-Result: 294/299 decisions and routing (98.33%); 299/299 language label agreement on this fixed set; zero unsupported structured claim/reference failures. Exact timings are in `results.json` and vary with hardware. Five intentionally retained held-out phrases (one in each language group) were expected to signal duplicate payment but instead receive a safe unsupported-intent escalation. The failures are evidence of bounded lexicon coverage, not hidden; see raw results and UI Evaluation.
+Baseline: 294/299 decisions and routing (98.33%), 299/299 language labels, zero unsupported structured claim failures. Five known misses safely escalated. Updated compositional matcher: 299/299 on the same dataset, including the previously missed paraphrases, and zero unsupported structured claims. The known dataset is now regression coverage, not independent validation. The separately specified synthetic 15-case challenge in tests/test_composition.py covers repetitions, negation, unsupported issues, injection, plus account scope and pending settlement. All 64 tests passed. Neither evaluation is human-annotated production data.
 
 | Language grouping | Correct / total |
 |---|---:|

@@ -47,5 +47,5 @@ class EngineTests(unittest.TestCase):
   r=self.get(text="రెండు సార్లు డబ్బు కట్ అయింది. ORD-89210");self.assertEqual(r["language"],"te");self.assertEqual(r["decision"],"duplicate_review")
  def test_hinglish(self):
   r=self.get(text="Mera payment do baar kata ORD-89210");self.assertEqual(r["language"],"hi-en");self.assertEqual(r["decision"],"duplicate_review")
- def test_holdout_safe(self):
-  r=self.get(text="I see an extra identical debit after checking out once. ORD-89210");self.assertEqual(r["decision"],"unsupported_intent");self.assertEqual(r["action"],"escalate");self.assertIsNone(r["potential_excess_minor"])
+ def test_prior_holdout_resolved(self):
+  r=self.get(text="I see an extra identical debit after checking out once. ORD-89210");self.assertEqual(r["decision"],"duplicate_review");self.assertEqual(r["action"],"review");self.assertEqual(r["potential_excess_minor"],249900)
