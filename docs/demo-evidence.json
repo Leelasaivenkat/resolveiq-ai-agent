@@ -123,7 +123,7 @@
         ]
       }
     ],
-    "latency_ms": 24.603,
+    "latency_ms": 30.97,
     "model_cost_usd": 0,
     "mode": "offline deterministic evidence agent",
     "financial_actions": false
@@ -252,7 +252,7 @@
         ]
       }
     ],
-    "latency_ms": 0.123,
+    "latency_ms": 0.135,
     "model_cost_usd": 0,
     "mode": "offline deterministic evidence agent",
     "financial_actions": false

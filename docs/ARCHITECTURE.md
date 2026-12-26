@@ -32,7 +32,7 @@ flowchart LR
 | Snapshot+revision optimistic locking | Prevent stale or repeated draft approval. | SQLite write lock is sufficient for local demo; production needs Postgres transactions and migration. |
 | SHA-256 evidence & audit chain | Detect accidental revision mismatch and preserve history in application. | Does not protect against privileged DB rewrite; use external signed append-only audit. |
 | Pure static UI | Lower setup cost on Mac, no bundler or paid cloud. | React/Next upgrade beneficial at scale; current UI browser visual verification pending. |
-| Model advisory opt-in | Demonstrates structured schema, quote validation, local data control and graceful fallback. | Does not resolve unsupported requests automatically; live model testing and human labels required before use. |
+| Model advisory opt-in | Demonstrates structured schema, quote validation, local data control and graceful fallback. | Does not resolve unsupported requests automatically; live Qwen 0.5B results show poor semantics; stronger models and independent human labels required before use. |
 
 ## Boundaries
 No real integrations; no mutation in fixture ledger; no financial tools; no inbox or outbound actions. Demo session endpoint mints random workspace-scoped tokens for fictional customer and reviewer roles in same client, so users can rehearse both roles. It is not a security system for real accounts. Use only local loopback. Bearer tokens stored hashed at rest; no expiry because this is a short-lived demo, no real identities. Review notes stored as text. UI avoids rendering injected HTML. The application cannot authenticate real people or guarantee tamper-proof operation.
