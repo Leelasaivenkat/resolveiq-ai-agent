@@ -1,4 +1,6 @@
 # ResolveIQ
+
+**Actual workflow video:** [Watch the captioned terminal walkthrough (MP4)](docs/project-walkthrough.mp4) — Actual local API investigation, reviewer approval, stale-case rejection and audit history. Recorded local interaction with synthetic data; no narration.
 **Evidence-first multilingual payment-support agent**  
 A practical AI implementation portfolio case for Junior GenAI Developer, AI Automation Associate and AI Implementation Analyst roles.
 
